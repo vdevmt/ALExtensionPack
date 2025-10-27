@@ -1,6 +1,9 @@
 # Change Log
 All notable changes to the "AL Extension Pack" extension.
 
+## [1.0.24] - 2025-10-27
+Added "vdevmt.al-advanced-tools-suite".
+
 ## [1.0.23] - 2023-05-16
 Removed the code-spell-checker again, because it simply add too much clutter.  This was also the feedback from many of you.
 
